@@ -8,6 +8,7 @@ I like developing software, messing around with technology, and creating tools t
 
 - **[Kinemium](https://github.com/quadigen/Kinemium-Engine)** - Open source game engine with a creator-first approach.
 - **[Construct](https://github.com/Construct-Development-Foundation/Construct)** - Multiplayer physics sandbox game built on Kinemium Engine.
+- **[CSTMOD](https://github.com/Qquaded/cstmod)** - Smaller RBXM alternative.
 - Studying game engine architecture, rendering, scripting, and developer tools.
 - Creating projects and messing around with new technologies.
 
